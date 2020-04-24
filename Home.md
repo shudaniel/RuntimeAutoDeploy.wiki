@@ -1,4 +1,4 @@
-Welcome to RAD! 
+Welcome to RAD!  
 
 We aim to help folks concentrate on their research and not worry about deploying their functions/applications. 
 
