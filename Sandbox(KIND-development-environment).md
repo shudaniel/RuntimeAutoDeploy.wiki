@@ -32,3 +32,7 @@ kubectl cluster-info --context kind-RAD_node
 ```
 
 For more information, please visit the official [kind documentation](https://kind.sigs.k8s.io/docs/user/quick-start/)
+
+TIPS:
+* All ```kubectl``` commands will work just fine with kind. 
+* To get the newly created node, ```kubectl get nodes```
