@@ -1,0 +1,10 @@
+The high-level workflow of this platform is as follows - 
+
+
+[[images/RuntimeSystems_HighLevel.png]]
+
+
+
+
+
+
