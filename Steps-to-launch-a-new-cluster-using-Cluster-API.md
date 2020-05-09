@@ -139,3 +139,4 @@ kubectl --kubeconfig=./capi-quickstart.kubeconfig \
 kubectl --kubeconfig=./capi-quickstart.kubeconfig get nodes
 ```
  
+PS: This document would be incomplete if we fail to recognize all the help extended by a friend - [Nikhlesh Goenka](https://www.linkedin.com/in/nikhleshgoenka/)
