@@ -98,7 +98,7 @@ export AWS_REGION=us-east-1
 export AWS_ACCESS_KEY_ID=<access_key>
 export AWS_SECRET_ACCESS_KEY=<aws_secret>
 
-clusterawsadm alpha bootstrap create-stacl
+clusterawsadm alpha bootstrap create-stack
 export AWS_B64ENCODED_CREDENTIALS=$(clusterawsadm alpha bootstrap encode-aws-credentials)
 clusterctl init --infrastructure aws
 ```
