@@ -1,6 +1,9 @@
 The goal of this project is to ultimately launch a new cluster k8s cluster on another instance using Cluster API. 
 We decided on using an AWS instance with an existing k8s cluster(management cluster). 
 
+### TL;DR  
+Script for the initializing the newly created AWS instance is committed [here](https://github.com/shudaniel/RuntimeAutoDeploy/blob/master/setup/rad_management_cluster.sh) 
+ 
 ## Create an AWS ec2 instance
 1. Create an AWS instance. For this, go to the AWS console
 2. Go to EC2
