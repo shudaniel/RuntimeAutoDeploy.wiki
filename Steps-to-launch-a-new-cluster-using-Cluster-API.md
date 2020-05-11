@@ -90,6 +90,7 @@ sudo mv ./clusterawsadm /usr/local/bin/clusterawsadm
 
 To test this: clusterawsadm version
 ```
+To that end, the script which executes the above steps is committed [here](https://github.com/shudaniel/RuntimeAutoDeploy/blob/master/setup/rad_management_cluster.sh)
 
 Now, since we are using AWS to spin off the new clusters, the AWS ec2 instance needs to be initialized so that cluster-api can act on it
 To do this, follow these steps
