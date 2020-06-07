@@ -142,5 +142,43 @@ kubectl --kubeconfig=./capi-quickstart.kubeconfig \
 
 kubectl --kubeconfig=./capi-quickstart.kubeconfig get nodes
 ```
- 
-PS: Our document here would be incomplete if we fail to recognize all the help extended by a friend - [Nikhlesh Goenka](https://www.linkedin.com/in/nikhleshgoenka/). Thank you! :) 
+## Install the Go development environment
+Please note that the working directory("work" in the example below) should be an empty directory.
+```
+sudo su
+curl -O https://dl.google.com/go/go1.14.3.linux-amd64.tar.gz
+tar xvf go1.14.3.linux-amd64.tar.gz
+sudo chown -R root:root ./go
+sudo mv go /usr/local
+mkdir -p $HOME/work
+export GOPATH=$HOME/work
+export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
+mkdir -p $HOME/work/src
+cd $HOME/work/src 
+```
+## Clone RuntimeAutoDeploy Repository
+```
+git clone https://github.com/shudaniel/RuntimeAutoDeploy.git
+cd RuntimeAutoDeploy
+go run trigger/main.go
+```
+At this stage, the API handlers are running. 
+
+## Invoke the trigger API
+You can use POSTMAN for this or a simple cURL request would do
+```
+POST call:
+http://<aws_ip_address>:8080/trigger
+POST Body:
+{
+	"gitrepo": "https://github.com/shudaniel/RuntimeAutoDeploy.git"
+}
+
+Response: A unique trace ID
+```
+
+## Invoke the status API
+```
+GET call:
+http://<aws_ip_address>:8080/status?TRACE_ID=<trace_id_from_previous_response>
+```
