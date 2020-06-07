@@ -154,7 +154,7 @@ mkdir -p $HOME/work
 export GOPATH=$HOME/work
 export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
 mkdir -p $HOME/work/src
-cd $HOME/work/src 
+cd $HOME/work/src
 
 // Get all the dependencies
 go get github.com/docker/docker/api/types
